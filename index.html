@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en" data-l="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Antonis Balaskas</title>
+<meta name="description" content="Data analyst in Athens. Python and SQL pipelines, Power BI, and research on data modelling for language models.">
+<link rel="canonical" href="https://antonisbalaskas.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://antonisbalaskas.github.io/">
+<meta property="og:title" content="Antonis Balaskas, Data Analyst">
+<meta property="og:description" content="Python and SQL pipelines, Power BI, and research on data modelling for language models.">
+<meta property="og:image" content="https://antonisbalaskas.github.io/preview.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='%230a0f15' d='M0 0h16v16H0z'/%3E%3Cpath fill='%234cb2ff' d='M3 3h4v4H3zM9 3h4v4H9zM3 9h4v4H3z'/%3E%3Cpath fill='%23ffb650' d='M9 9h4v4H9z'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;600;700&family=Handjet:wght@600;700&family=JetBrains+Mono:wght@400;600&display=swap">
+<style>
+/* One dark palette on purpose: retro terminal in deep blue. */
+:root{--bg:#0a0f15;--panel:#111a24;--panel2:#17232f;--line:#2a3a4a;--ink:#eef4f8;--text:#b9c7d3;--mute:#8396a6;--blue:#4cb2ff;--deep:#1c6fc4;--pale:#c4e5ff;--shade:#0e3357;--amber:#ffb650;
+--px:polygon(0 4px,4px 4px,4px 0,calc(100% - 4px) 0,calc(100% - 4px) 4px,100% 4px,100% calc(100% - 4px),calc(100% - 4px) calc(100% - 4px),calc(100% - 4px) 100%,4px 100%,4px calc(100% - 4px),0 calc(100% - 4px));--mono:"JetBrains Mono",ui-monospace,monospace;--pix:Handjet,"JetBrains Mono",monospace}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:76px;background:var(--bg)}
+body{color-scheme:dark;margin:0;background:var(--bg);color:var(--text);font:17px/1.6 Commissioner,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4,p,ul,ol,figure,blockquote{margin:0;padding:0}ul,ol{list-style:none}a{color:inherit}b,strong{color:var(--ink);font-weight:600}
+h2{font:700 clamp(46px,7vw,68px)/1 var(--pix);color:var(--ink);text-wrap:balance}h3{font:700 23px/1.25 Commissioner,system-ui,sans-serif;color:var(--ink)}
+.wrap{padding-inline:max(18px,4vw,calc((100vw - 1180px)/2))}section.wrap{padding-block:clamp(56px,8vw,104px)}
+.no{display:flex;align-items:center;gap:12px;font:600 15px var(--mono);color:var(--blue);margin-bottom:14px}.no::after{content:"";width:46px;height:4px;background:repeating-linear-gradient(90deg,var(--blue) 0 4px,transparent 4px 8px)}
+.sub{margin-top:14px;font-size:18px;max-width:62ch}.lab{font:600 13px/1.4 var(--mono);color:var(--pale)}
+.box{background:var(--panel);border:1px solid var(--line);padding:22px}
+.tags{display:flex;flex-wrap:wrap;gap:8px}.tags li{font:400 13px/1 var(--mono);color:var(--ink);padding:9px 11px;background:var(--panel2);clip-path:var(--px)}
+.btn{position:relative;isolation:isolate;display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 22px;border:0;font:700 16px/1 Commissioner,system-ui,sans-serif;color:#04121f;background:var(--blue);clip-path:var(--px);text-decoration:none;cursor:pointer}
+.btn.out{background:var(--line);color:var(--ink)}.btn.out::before{content:"";position:absolute;inset:2px;z-index:-1;background:var(--bg);clip-path:var(--px)}.btn:hover{background:var(--pale)}.btn.out:hover{background:var(--blue)}
+.seg{display:inline-flex;padding:4px;background:var(--panel2);clip-path:var(--px)}.seg button{border:0;min-height:42px;padding:0 14px;background:none;color:var(--text);font:600 14px/1 var(--mono);cursor:pointer;clip-path:var(--px)}.seg button[aria-pressed=true]{background:var(--blue);color:#04121f}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px}.btn:focus-visible,.seg button:focus-visible{outline-offset:-5px}
+html[data-l=en] [lang=el],html[data-l=el] body [lang=en]{display:none!important}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:9;display:flex;align-items:center;gap:14px;min-height:66px;background:#0a0f15f2;border-bottom:1px solid var(--line)}
+.logo{font:700 32px/1 var(--pix);color:var(--ink);text-decoration:none;margin-right:auto;display:flex;align-items:center;gap:5px;min-height:44px}.logo::after{content:"";width:10px;height:20px;background:var(--blue)}
+header nav{display:flex;gap:2px}header nav a{display:flex;align-items:center;min-height:42px;padding:0 13px;text-decoration:none;color:var(--text);font-size:16px}header nav a:hover,header nav a.on{background:var(--panel2);color:var(--ink)}
+header .seg button{min-height:36px;padding:0 11px}#burger{display:none;width:48px;height:46px;border:0;background:var(--panel2);clip-path:var(--px);cursor:pointer;padding:0}#burger i{display:block;width:22px;height:3px;margin:5px auto;background:var(--ink)}
+@media(max-width:860px){#burger{display:block}header nav{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;padding:8px 18px 16px;background:var(--panel);border-bottom:1px solid var(--line)}header nav.open{display:flex}header nav a{min-height:48px;font-size:18px}}
+</style>
+<header class="wrap">
+  <a class="logo" href="#top" aria-label="Antonis Balaskas">AB</a>
+  <nav id="nav" aria-label="Sections">
+    <a href="#about"><span lang="en">About</span><span lang="el">Σχετικά</span></a>
+    <a href="#journey"><span lang="en">Journey</span><span lang="el">Πορεία</span></a>
+    <a href="#thesis"><span lang="en">Thesis</span><span lang="el">Διπλωματική</span></a>
+    <a href="#skills"><span lang="en">Skills</span><span lang="el">Δεξιότητες</span></a>
+    <a href="#projects">Projects</a>
+    <a href="#contact"><span lang="en">Contact</span><span lang="el">Επικοινωνία</span></a>
+  </nav>
+  <div class="seg" id="langs" role="group" aria-label="Language"><button type="button" data-v="en" aria-pressed="true" aria-label="English">EN</button><button type="button" data-v="el" aria-pressed="false" aria-label="Ελληνικά">ΕΛ</button></div>
+  <button id="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav"><i></i><i></i></button>
+</header>
+
+<main id="top">
+<style>
+.hero{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);align-items:center;gap:24px;min-height:min(820px,calc(100vh - 66px));background:radial-gradient(ellipse 46% 62% at 78% 46%,#0f2f4d 0,transparent 100%),radial-gradient(#1b2836 1px,transparent 1.5px) 0 0/24px 24px var(--bg);padding-block:36px}
+.hero h1{font:700 clamp(74px,10.2vw,136px)/.82 var(--pix);color:var(--ink);margin:18px 0 22px -3px}.hero h1 span{display:block}
+.hero h1 span+span{color:transparent;background:linear-gradient(var(--pale) 0 27%,var(--blue) 27% 60%,var(--deep) 60%);-webkit-background-clip:text;background-clip:text;filter:drop-shadow(5px 5px 0 var(--shade))}
+.prompt{font:400 16px/1.4 var(--mono);min-height:23px;color:var(--text)}.prompt em{font-style:normal;color:var(--blue)}.prompt::after{content:"";display:inline-block;width:10px;height:19px;margin-left:4px;vertical-align:-4px;background:var(--blue);animation:bl 1.1s steps(2) infinite}@keyframes bl{50%{opacity:0}}
+.hero .role{font:400 17px/1.5 var(--mono);color:var(--pale);margin-bottom:14px}.hero .in{font-size:19px;max-width:48ch}.go{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.demo{align-self:stretch;position:relative;min-height:560px}#cv{position:absolute;inset:0;width:100%;height:100%;cursor:pointer}
+.live{position:absolute;right:0;bottom:0;width:252px;background:#111a24ee;border:1px solid var(--line);padding:14px 16px;font:400 14px/1.4 var(--mono)}.live div{display:flex;justify-content:space-between;gap:10px;padding:6px 0;border-bottom:1px solid var(--line)}.live div b{font-variant-numeric:tabular-nums}
+.live .lab{display:flex;align-items:center;gap:8px;margin-bottom:4px}.live .lab::before{content:"";width:9px;height:9px;background:var(--blue);outline:4px solid #4cb2ff40}.live p:not(.lab){margin-top:12px;font-size:13px;color:var(--mute)}
+#flip{width:100%;margin-top:12px;min-height:44px;font:600 14px var(--mono)}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr);gap:22px;min-height:0;padding-block:30px 0;background:radial-gradient(ellipse 90% 30% at 60% 72%,#0f2f4d 0,transparent 100%),radial-gradient(#1b2836 1px,transparent 1.5px) 0 0/24px 24px var(--bg)}.hero .in{font-size:18px}.demo{min-height:0;margin-inline:-18px}#cv{position:static;display:block;height:350px}.live{position:static;width:auto;border-inline:0;padding-inline:18px}.go .btn{padding:0 15px;font-size:15px}.go{gap:10px}}
+</style>
+<section class="hero wrap" id="hero">
+  <div>
+    <p class="prompt" aria-hidden="true"><em>SQL&gt;</em> <span id="typed">SELECT * FROM antonis;</span></p>
+    <h1><span>Antonis</span><span>Balaskas</span></h1>
+    <p class="role">Data Analyst · Python, SQL &amp; LLMs</p>
+    <p class="in" lang="en">I build the pipelines, checks and reports behind airline revenue, and study how data modelling helps language models answer correctly.</p>
+    <p class="in" lang="el">Φτιάχνω τις ροές δεδομένων, τους ελέγχους και τις αναφορές πίσω από τα έσοδα μιας αεροπορικής, και μελετώ πώς η μοντελοποίηση δεδομένων βοηθά τα γλωσσικά μοντέλα να απαντούν σωστά.</p>
+    <div class="go"><a class="btn" href="#thesis"><span lang="en">See my MSc thesis</span><span lang="el">Η διπλωματική μου</span></a><a class="btn out cvlink" href="Antonis_Balaskas_CV.pdf" download><span lang="en">Download CV</span><span lang="el">Κατέβασε το CV</span></a></div>
+  </div>
+  <div class="demo">
+    <canvas id="cv" role="img" aria-label="Rows of data as small squares. Scattered in the raw state, they snap into two fact tables and five dimension tables, and invalid rows move to quarantine."></canvas>
+    <div class="live">
+      <p class="lab">live star schema</p>
+      <div><span lang="en">state</span><span lang="el">κατάσταση</span><b id="l-state">modelled</b></div>
+      <div><span lang="en">rows in tables</span><span lang="el">εγγραφές σε πίνακες</span><b id="l-rows">152</b></div>
+      <div><span lang="en">in quarantine</span><span lang="el">σε καραντίνα</span><b id="l-bad">20</b></div>
+      <div><span lang="en">correct answers</span><span lang="el">σωστές απαντήσεις</span><b id="l-acc">80%</b></div>
+      <button class="btn out" id="flip" type="button"><span class="toraw"><span lang="en">Back to raw data</span><span lang="el">Πίσω στα ακατέργαστα</span></span><span class="tostar" hidden><span lang="en">Model the data</span><span lang="el">Μοντελοποίησέ τα</span></span></button>
+      <p lang="en">Accuracy is a real thesis result for Qwen2.5-Coder 7B. The rows are a drawing.</p><p lang="el">Η ακρίβεια είναι πραγματικό αποτέλεσμα της διπλωματικής για το Qwen2.5-Coder 7B. Οι εγγραφές είναι σχέδιο.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+.about{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:28px 52px;margin-top:38px}.about>div{display:grid;gap:20px;align-content:start;font-size:18px}
+.now{background:linear-gradient(160deg,#12395d,var(--panel) 62%);border-color:#2b608f;box-shadow:6px 6px 0 var(--shade);display:grid;gap:8px;font-size:17px}
+.lang{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px 16px;align-items:center;margin-top:12px;font-size:16px}.lang i{height:9px;background:repeating-linear-gradient(90deg,var(--blue) 0 calc(16.666% - 4px),transparent calc(16.666% - 4px) 16.666%)}.lang .v{font:400 14px var(--mono);color:var(--mute)}
+@media(max-width:860px){.about{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="wrap" id="about">
+  <p class="no">01</p><h2><span lang="en">About me</span><span lang="el">Σχετικά με μένα</span></h2>
+  <div class="about">
+    <div>
+      <p lang="en">I'm a <b>data analyst</b> with a degree in <b>Statistics and Insurance Science</b>. I hold an MSc in Advanced Information Systems from the University of Piraeus and I'm completing an <b>MSc in Data Science</b> at the International Hellenic University.</p>
+      <p lang="el">Είμαι <b>data analyst</b> με πτυχίο <b>Στατιστικής και Ασφαλιστικής Επιστήμης</b>. Έχω μεταπτυχιακό στα Προηγμένα Συστήματα Πληροφορικής από το Πανεπιστήμιο Πειραιώς και ολοκληρώνω <b>MSc in Data Science</b> στο Διεθνές Πανεπιστήμιο της Ελλάδος.</p>
+      <p lang="en">Most of my work happens before the report: getting data out of different systems, bringing it into one shape and <b>proving that the numbers agree</b>. I do it with Python and SQL, and I show the result in Power BI.</p>
+      <p lang="el">Το μεγαλύτερο μέρος της δουλειάς μου γίνεται πριν από την αναφορά: παίρνω δεδομένα από διαφορετικά συστήματα, τα φέρνω σε κοινή μορφή και <b>αποδεικνύω ότι τα νούμερα συμφωνούν</b>. Το κάνω με Python και SQL, και δείχνω το αποτέλεσμα σε Power BI.</p>
+      <p lang="en">In my research I apply the same habit to <b>language models</b>: controlled experiments, known answers and statistical tests instead of impressions.</p>
+      <p lang="el">Στην έρευνά μου κάνω το ίδιο με τα <b>γλωσσικά μοντέλα</b>: ελεγχόμενα πειράματα, γνωστές απαντήσεις και στατιστικούς ελέγχους, όχι εντυπώσεις.</p>
+    </div>
+    <div>
+      <div class="box now"><p class="lab"><span lang="en">now</span><span lang="el">τώρα</span></p><h3>Reporting Data Analyst</h3><p>Aegean Airlines, <span lang="en">Finance · Athens</span><span lang="el">Οικονομικά · Αθήνα</span></p>
+        <p lang="en">I look after the data behind revenue accounting, from raw sales files to month-end reports.</p><p lang="el">Φροντίζω τα δεδομένα πίσω από τη λογιστική εσόδων, από τα αρχεία πωλήσεων ως τις αναφορές τέλους μήνα.</p></div>
+      <div class="box"><p class="lab"><span lang="en">languages</span><span lang="el">γλώσσες</span></p><div class="lang"><span><span lang="en">Greek</span><span lang="el">Ελληνικά</span></span><i></i><span class="v"><span lang="en" class="v">native</span><span lang="el" class="v">μητρική</span></span><span><span lang="en">English</span><span lang="el">Αγγλικά</span></span><i></i><span class="v">C2</span></div></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.gantt{margin-top:34px;padding:20px 22px 44px}.gantt figcaption{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between;font-size:15px;margin-bottom:18px}.gantt .key>span::before{content:"";display:inline-block;width:11px;height:11px;margin-right:7px;background:var(--c)}.gantt .key{display:flex;gap:18px}
+#g{position:relative;display:grid;gap:14px;padding-top:30px}.gr{display:grid;grid-template-columns:230px minmax(0,1fr);gap:18px;align-items:center;position:relative}.gr>span{text-align:right;font-size:16px;color:var(--ink);line-height:1.25}
+.tr{position:relative;height:24px}.tr i{position:absolute;top:0;bottom:0;background:repeating-linear-gradient(90deg,var(--c) 0 calc(80%/var(--n)),transparent calc(80%/var(--n)) calc(100%/var(--n)))}
+.ax{position:absolute;inset:0 0 0 248px;pointer-events:none}.ax u{position:absolute;top:0;bottom:0;border-left:1px solid var(--line);padding-left:6px;font:400 13px var(--mono);color:var(--mute);text-decoration:none}.ax u.t{border-left:2px dashed var(--pale);color:var(--pale);padding:0}.ax u.t span{position:absolute;right:5px;bottom:-22px;white-space:nowrap}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:18px;margin-top:18px}.cards .box{display:grid;gap:10px;align-content:start}.cards li{padding-left:18px;position:relative}.cards ul:not(.tags) li::before{content:"";position:absolute;left:0;top:.62em;width:6px;height:6px;background:var(--blue)}.cards .tags li{padding-left:11px}
+.cards ul:not(.tags){display:grid;gap:7px;font-size:16px}.when{font:400 14px var(--mono);color:var(--pale)}
+@media(max-width:700px){.gantt{padding-inline:14px}.gr{grid-template-columns:minmax(0,1fr);gap:4px}.gr>span{text-align:left;font-size:15px;position:relative;z-index:1;justify-self:start;background:var(--panel);padding-right:8px}.ax{inset:0}.ax u{padding-left:3px}}
+</style>
+<section class="wrap" id="journey">
+  <p class="no">02</p><h2><span lang="en">Journey</span><span lang="el">Πορεία</span></h2>
+  <p class="sub" lang="en">Work and studies since 2020. One square is one month.</p><p class="sub" lang="el">Δουλειά και σπουδές από το 2020. Κάθε τετράγωνο είναι ένας μήνας.</p>
+  <figure class="box gantt"><figcaption><b lang="en">Work and studies</b><b lang="el">Δουλειά και σπουδές</b><span class="key"><span style="--c:var(--amber)"><span lang="en">Studies</span><span lang="el">Σπουδές</span></span><span style="--c:var(--blue)"><span lang="en">Work</span><span lang="el">Δουλειά</span></span></span></figcaption><div id="g"></div></figure>
+  <div class="cards">
+    <article class="box"><p class="when">10/2022 – <span lang="en">today</span><span lang="el">σήμερα</span></p><h3>Reporting Data Analyst</h3><p>Aegean Airlines, <span lang="en">Finance</span><span lang="el">Οικονομικά</span></p>
+      <ul lang="en"><li>Build Python and SQL pipelines that reconcile sales, card payments and billing.</li><li>Contribute to the migration of revenue data to an AWS data lake.</li><li>Co-maintain 100+ scheduled Oracle jobs for finance and tax reporting.</li><li>Led the department's move from manual Excel to automated workflows.</li></ul>
+      <ul lang="el"><li>Φτιάχνω ροές σε Python και SQL που συμφωνούν πωλήσεις, πληρωμές με κάρτα και τιμολογήσεις.</li><li>Συμμετέχω στη μεταφορά των δεδομένων εσόδων σε data lake στο AWS.</li><li>Συντηρώ με την ομάδα 100+ προγραμματισμένες εργασίες Oracle για οικονομικές και φορολογικές αναφορές.</li><li>Ηγήθηκα της μετάβασης του τμήματος από χειροκίνητα Excel σε αυτοματοποιημένες ροές.</li></ul>
+      <ul class="tags"><li>Python</li><li>Oracle PL/SQL</li><li>Power BI</li><li>Power Apps</li></ul></article>
+    <article class="box"><p class="when">10/2024 – <span lang="en">today</span><span lang="el">σήμερα</span></p><h3>MSc in Data Science</h3><p lang="en">International Hellenic University</p><p lang="el">Διεθνές Πανεπιστήμιο της Ελλάδος</p>
+      <ul lang="en"><li>Machine learning, NLP and advanced databases.</li><li>Big data with Hadoop and Spark.</li><li>Thesis on modelled data for text-to-SQL.</li></ul><ul lang="el"><li>Machine learning, NLP και προχωρημένες βάσεις δεδομένων.</li><li>Big data με Hadoop και Spark.</li><li>Διπλωματική για μοντελοποιημένα δεδομένα στο text-to-SQL.</li></ul>
+      <ul class="tags"><li>dbt</li><li>Airflow</li><li>LLMs</li><li>Spark</li></ul></article>
+    <article class="box"><p class="when">02/2022 – 09/2022</p><h3>Junior Business Intelligence Analyst</h3><p>Ergoman</p>
+      <ul lang="en"><li>Built Tableau dashboards to stakeholder requirements.</li><li>Ran Tableau Online and the scheduled refreshes fed from SAP.</li></ul><ul lang="el"><li>Dashboards σε Tableau με βάση τις ανάγκες των τμημάτων.</li><li>Διαχείριση Tableau Online και προγραμματισμένων ανανεώσεων από SAP.</li></ul>
+      <ul class="tags"><li>Tableau</li><li>SAP</li></ul></article>
+    <article class="box"><p class="when">10/2020 – 09/2022</p><h3>MSc in Advanced Information Systems</h3><p lang="en">University of Piraeus</p><p lang="el">Πανεπιστήμιο Πειραιώς</p><ul lang="en"><li>Thesis: COVID-19 data analysis and forecasting in Python with ARIMA models.</li></ul><ul lang="el"><li>Διπλωματική: ανάλυση και πρόβλεψη δεδομένων COVID-19 σε Python με μοντέλα ARIMA.</li></ul></article>
+    <article class="box"><p class="when">10/2013 – 06/2018</p><h3>BSc in Statistics &amp; Insurance Science</h3><p lang="en">University of Piraeus</p><p lang="el">Πανεπιστήμιο Πειραιώς</p><ul lang="en"><li>Regression, analysis of variance and hypothesis testing, in R and SPSS.</li></ul><ul lang="el"><li>Παλινδρόμηση, ανάλυση διακύμανσης και έλεγχοι υποθέσεων, σε R και SPSS.</li></ul></article>
+    <article class="box"><p class="when">2023 – 2025</p><h3><span lang="en">Courses</span><span lang="el">Σεμινάρια</span></h3><ul><li>Prompt Engineering &amp; Programming with OpenAI, Columbia University, online (2025)</li><li>Big Data Analytics, <span lang="en">University of Patras</span><span lang="el">Πανεπιστήμιο Πατρών</span> (2023)</li><li>Supervised Machine Learning, DeepLearning.AI / Stanford Online (2023)</li></ul></article>
+  </div>
+</section>
+
+<style>
+#thesis{background:radial-gradient(ellipse 60% 520px at 50% 0,#0f2f4d 0,transparent 100%)}#thesis h2 em{font-style:normal;color:transparent;background:linear-gradient(var(--pale) 0 27%,var(--blue) 27% 62%,var(--deep) 62%);-webkit-background-clip:text;background-clip:text}
+.tin{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:22px 48px;margin-top:26px;font-size:18px}
+.nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:42px;border:1px solid var(--line)}.nums div{padding:24px 24px 22px;border-left:1px solid var(--line);margin-left:-1px}.nums b{display:block;font:700 70px/.9 var(--pix)}.nums b::after{content:"";display:block;width:32px;height:6px;margin:12px 0 10px;background:repeating-linear-gradient(90deg,var(--blue) 0 6px,transparent 6px 13px)}
+.part{margin-top:64px}.part>h3,.half h3.p{font:700 40px/1 var(--pix);display:flex;gap:14px;align-items:baseline}.part h3 small{font:600 17px var(--mono);color:var(--blue)}.part>p{margin-top:12px;max-width:70ch}
+.pipe{display:grid;grid-template-columns:1fr 1fr 1.15fr 1fr 1fr;gap:34px;margin-top:24px;align-items:stretch}.pipe .box{position:relative;padding:16px;display:grid;gap:5px;align-content:center;font-size:15px;line-height:1.45}.pipe h4{font:700 18px/1.25 Commissioner,system-ui,sans-serif;color:var(--ink)}.pipe>*:not(:first-child)::before{content:"";position:absolute;right:100%;top:50%;width:34px;height:4px;margin-right:1px;background:repeating-linear-gradient(90deg,var(--blue) 0 5px,transparent 5px 10px)}
+.pipe>div{position:relative}.pipe .two{display:grid;gap:12px}.pipe .end{background:linear-gradient(160deg,#12395d,var(--panel));border-color:#2b608f}.pipe .am{border-color:#8a6428}.pipe .am .lab{color:var(--amber)}
+@media(max-width:860px){.tin{grid-template-columns:minmax(0,1fr)}.nums{grid-template-columns:repeat(2,minmax(0,1fr))}.nums div{padding:18px 16px;border-top:1px solid var(--line);margin-top:-1px}.nums b{font-size:58px}.pipe{grid-template-columns:minmax(0,1fr);gap:26px}.pipe>*:not(:first-child)::before{right:auto;left:26px;top:auto;bottom:100%;width:4px;height:26px;margin:0 0 1px;background:repeating-linear-gradient(var(--blue) 0 5px,transparent 5px 10px)}}
+</style>
+<section class="wrap" id="thesis">
+  <p class="no">03</p><p class="lab" style="margin-bottom:12px"><span lang="en">MSc thesis · International Hellenic University · in progress</span><span lang="el">Διπλωματική · Διεθνές Πανεπιστήμιο της Ελλάδος · σε εξέλιξη</span></p>
+  <h2><em>Modelling</em> Before Prompting</h2>
+  <div class="tin">
+    <p lang="en">Language models write good SQL on benchmarks and poor SQL on real company databases, where names are cryptic, dates are text and some rows should not be there. Most research tries to fix this in the prompt. My thesis asks whether it can be fixed <b>before the data reaches the model</b>, by turning raw tables into a tested <b>star schema</b>.</p>
+    <p lang="el">Τα γλωσσικά μοντέλα γράφουν καλή SQL στα benchmarks και κακή σε πραγματικές εταιρικές βάσεις, όπου τα ονόματα είναι δυσνόητα, οι ημερομηνίες είναι κείμενο και κάποιες εγγραφές δεν έπρεπε να υπάρχουν. Η έρευνα προσπαθεί συνήθως να το λύσει στο prompt. Η διπλωματική μου εξετάζει αν λύνεται <b>πριν φτάσουν τα δεδομένα στο μοντέλο</b>, κάνοντας τους ακατέργαστους πίνακες ένα ελεγμένο <b>star schema</b>.</p>
+    <ul class="tags" style="align-content:start"><li>PostgreSQL</li><li>dbt</li><li>Airflow</li><li>Docker</li><li>Ollama</li><li>Python</li><li>Text-to-SQL</li><li>LLM evaluation</li></ul>
+  </div>
+  <div class="nums">
+    <div><b data-n="1920">1,920</b><span lang="en">answers scored</span><span lang="el">απαντήσεις που βαθμολογήθηκαν</span></div>
+    <div><b data-n="60">60</b><span lang="en">business questions</span><span lang="el">επιχειρηματικές ερωτήσεις</span></div>
+    <div><b data-n="4">4</b><span lang="en">language models</span><span lang="el">γλωσσικά μοντέλα</span></div>
+    <div><b data-n="70">70</b><span lang="en">points, the largest accuracy gain</span><span lang="el">μονάδες, το μεγαλύτερο κέρδος ακρίβειας</span></div>
+  </div>
+
+  <div class="part"><h3><small>3.1</small><span lang="en">The pipeline</span><span lang="el">Η ροή</span></h3>
+    <p lang="en">The same business facts are stored raw and modelled, so any difference in accuracy comes from the shape of the data.</p><p lang="el">Τα ίδια δεδομένα υπάρχουν σε ακατέργαστη και μοντελοποιημένη μορφή, άρα κάθε διαφορά στην ακρίβεια οφείλεται στη δομή τους.</p>
+    <div class="pipe">
+      <div class="box"><p class="lab">raw</p><h4><span lang="en">9 messy tables</span><span lang="el">9 ακατάστατοι πίνακες</span></h4><p lang="en">text dates, coded values, test and duplicate rows</p><p lang="el">ημερομηνίες ως κείμενο, κωδικοί, δοκιμαστικές και διπλές εγγραφές</p></div>
+      <div class="box"><p class="lab">dbt</p><h4><span lang="en">Clean and test</span><span lang="el">Καθαρισμός και έλεγχοι</span></h4><p lang="en">rename, type, decode, deduplicate</p><p lang="el">ονόματα, τύποι, αποκωδικοποίηση, διπλότυπα</p></div>
+      <div class="two"><div class="box"><p class="lab">star schema</p><h4>2 facts, 5 dimensions</h4><p lang="en">equal to a hidden reference, by test</p><p lang="el">ίδιο με κρυφή αναφορά, με έλεγχο</p></div><div class="box am"><p class="lab">quarantine</p><p lang="en">rejected rows, kept with the reason</p><p lang="el">όσες απορρίφθηκαν, με την αιτία</p></div></div>
+      <div class="box"><p class="lab">LLMs</p><h4><span lang="en">2 local, 2 commercial</span><span lang="el">2 τοπικά, 2 εμπορικά</span></h4><p lang="en">each question becomes SQL</p><p lang="el">κάθε ερώτηση γίνεται SQL</p></div>
+      <div class="box end"><p class="lab">score</p><h4><span lang="en">Right or wrong</span><span lang="el">Σωστό ή λάθος</span></h4><p lang="en">run in a sandbox, compared with the known answer</p><p lang="el">εκτέλεση σε sandbox και σύγκριση με τη γνωστή απάντηση</p></div>
+    </div>
+  </div>
+
+<style>
+#bars{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:26px 44px;margin-top:22px}#bars h4{font:700 17px/1.3 Commissioner,system-ui,sans-serif;color:var(--ink)}#bars h4 small{font:400 14px var(--mono);color:var(--mute);margin-left:8px}
+.row{display:grid;grid-template-columns:44px minmax(0,1fr) 50px;gap:10px;align-items:center;margin-top:7px;font:400 14px var(--mono)}.row div{height:20px;background:repeating-linear-gradient(90deg,#1d2a37 0 calc(4% - 2px),transparent calc(4% - 2px) 4%)}.row i{display:block;height:100%;overflow:hidden;transition:clip-path .6s steps(12);background:repeating-linear-gradient(90deg,var(--c) 0 calc(4% - 2px),transparent calc(4% - 2px) 4%);clip-path:inset(0 calc(100% - var(--v)*1%) 0 0)}.row b{font-size:16px;text-align:right}
+.half{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:18px;margin-top:22px}.x{display:grid;grid-template-columns:minmax(92px,auto) minmax(0,1fr);gap:9px 14px;align-items:center;margin-top:14px;font-size:15px}.x i{display:flex;align-items:center;gap:10px;font:600 15px var(--mono);color:var(--ink);white-space:nowrap}.x i::before{content:"";height:20px;width:calc((100% - 86px)*var(--w));background:repeating-linear-gradient(90deg,var(--c) 0 8px,transparent 8px 10px)}
+.tabs{margin-top:20px;max-width:100%;overflow-x:auto;clip-path:none}.tabs button{flex:none}.case{margin-top:18px}.case>p{font-size:19px;color:var(--ink)}.case pre{margin:12px 0;padding:14px;overflow-x:auto;background:var(--bg);border:1px solid var(--line);font:400 14px/1.6 var(--mono);color:var(--text)}.case mark{background:none;color:var(--c)}.case .big{font:700 54px/1 var(--pix);color:var(--c);margin:10px 0 8px;overflow-wrap:anywhere}.case .lab{color:var(--c)}
+.find{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px;margin-top:22px}.find .box{border-top:4px solid var(--blue);display:grid;gap:8px;align-content:start}
+</style>
+  <div class="part"><h3><small>3.2</small><span lang="en">Every model gains</span><span lang="el">Κερδίζουν όλα τα μοντέλα</span></h3>
+    <p lang="en">Share of the 60 questions answered correctly at the first attempt. Switch on documentation to see its effect: on the raw tables, only the commercial models can use it.</p><p lang="el">Ποσοστό των 60 ερωτήσεων που απαντήθηκαν σωστά με την πρώτη. Πρόσθεσε τεκμηρίωση για να δεις τι αλλάζει: στους ακατέργαστους πίνακες την αξιοποιούν μόνο τα εμπορικά μοντέλα.</p>
+    <div class="seg" id="docs" role="group" aria-label="Documentation" style="margin-top:18px"><button type="button" data-v="0" aria-pressed="true"><span lang="en">tables only</span><span lang="el">μόνο πίνακες</span></button><button type="button" data-v="1" aria-pressed="false"><span lang="en">+ documentation</span><span lang="el">+ τεκμηρίωση</span></button></div>
+    <div id="bars"></div>
+  </div>
+
+  <div class="part"><h3><small>3.3</small><span lang="en">Documentation has a price</span><span lang="el">Η τεκμηρίωση κοστίζει</span></h3>
+    <p lang="en">For the commercial models, a well-documented raw schema is as accurate as the star schema. It is also more expensive, and the SQL is harder to review.</p><p lang="el">Στα εμπορικά μοντέλα, το ακατέργαστο σχήμα με καλή τεκμηρίωση είναι όσο ακριβές όσο το star schema. Είναι όμως πιο ακριβό στη χρήση, και η SQL ελέγχεται δυσκολότερα.</p>
+    <div class="half">
+      <div class="box"><b><span lang="en">Cost per correct answer</span><span lang="el">Κόστος ανά σωστή απάντηση</span></b><div class="x"><span>Star</span><i style="--w:.27;--c:var(--blue)">1×</i><span>Raw + docs</span><i style="--w:1;--c:var(--mute)">3.6–3.7×</i></div></div>
+      <div class="box"><b><span lang="en">Length of the SQL</span><span lang="el">Μήκος της SQL</span></b><div class="x"><span>Star</span><i style="--w:.27;--c:var(--blue)">1×</i><span>Raw + docs</span><i style="--w:.84;--c:var(--mute)">2.6–3.1×</i></div></div>
+    </div>
+  </div>
+
+  <div class="part"><h3><small>3.4</small><span lang="en">Wrong, and it looks fine</span><span lang="el">Λάθος που μοιάζει σωστό</span></h3>
+    <p lang="en">Three questions from the benchmark. On the raw tables the query runs without an error, and the answer is still wrong.</p><p lang="el">Τρεις ερωτήσεις από το benchmark. Στους ακατέργαστους πίνακες το ερώτημα τρέχει χωρίς σφάλμα, και η απάντηση είναι και πάλι λάθος.</p>
+    <div class="seg tabs" id="tabs" role="group" aria-label="Example"><button type="button" data-v="0" aria-pressed="true"><span lang="en">Test rows</span><span lang="el">Δοκιμαστικές</span></button><button type="button" data-v="1" aria-pressed="false"><span lang="en">Duplicates</span><span lang="el">Διπλές</span></button><button type="button" data-v="2" aria-pressed="false"><span lang="en">Text dates</span><span lang="el">Ημερομηνίες</span></button></div>
+    <div class="case"><p>“How many customers do we have?”</p><div class="half"><div class="box" style="--c:var(--amber)"><p class="lab">raw tables</p><p class="big">94</p><p lang="en">Claude Sonnet 5.5 counted every row, including three test accounts.</p><p lang="el">Το Claude Sonnet 5.5 μέτρησε όλες τις εγγραφές, μαζί με τρεις δοκιμαστικούς λογαριασμούς.</p></div><div class="box" style="--c:var(--blue)"><p class="lab">star schema</p><p class="big">91</p><p lang="en">The test accounts are already in quarantine, so counting is enough.</p><p lang="el">Οι δοκιμαστικοί λογαριασμοί είναι ήδη σε καραντίνα, οπότε αρκεί ένα μέτρημα.</p></div></div></div>
+    <div class="case" hidden><p>“Which customers generated a total net revenue above 30,000?”</p><div class="half"><div class="box" style="--c:var(--amber)"><p class="lab">raw tables</p><pre>WITH o AS (<mark>…valid, deduplicated orders…</mark>),
+     l AS (<mark>…numeric prices, discount / 100…</mark>),
+     c AS (<mark>…real customers only…</mark>)
+SELECT c.company_name,
+       sum(l.unit_price * l.quantity
+           * (1 - l.discount))
+FROM l JOIN o USING (order_id)
+       JOIN c USING (customer_id)
+GROUP BY 1
+HAVING sum(…) &gt; 30000</pre><p lang="en">The correct query needs three cleaning steps first. GPT-6.1 Sol missed the duplicate loads and returned too many customers.</p><p lang="el">Το σωστό ερώτημα θέλει πρώτα τρία βήματα καθαρισμού. Το GPT-6.1 Sol δεν είδε τις διπλές φορτώσεις και επέστρεψε περισσότερους πελάτες.</p></div><div class="box" style="--c:var(--blue)"><p class="lab">star schema</p><pre>SELECT c.company_name,
+       sum(o.<mark>net_amount</mark>)
+FROM fct_orders o
+JOIN dim_customer c
+     USING (customer_id)
+GROUP BY 1
+HAVING sum(o.net_amount) &gt; 30000</pre><p lang="en">The cleaning ran once, in tested code. The model only writes the logic of the question.</p><p lang="el">Ο καθαρισμός έγινε μία φορά, με ελεγμένο κώδικα. Το μοντέλο γράφει μόνο τη λογική της ερώτησης.</p></div></div></div>
+    <div class="case" hidden><p lang="en">An employee's hire date</p><p lang="el">Η ημερομηνία πρόσληψης ενός υπαλλήλου</p><div class="half"><div class="box" style="--c:var(--amber)"><p class="lab">raw tables</p><p class="big">'19920501'</p><p lang="en">Even with documentation, Claude Sonnet 5.5 returned the stored text instead of a date.</p><p lang="el">Ακόμα και με τεκμηρίωση, το Claude Sonnet 5.5 επέστρεψε το κείμενο όπως ήταν αποθηκευμένο, όχι ημερομηνία.</p></div><div class="box" style="--c:var(--blue)"><p class="lab">star schema</p><p class="big">1992-05-01</p><p lang="en">The column is a real date, and every run was correct.</p><p lang="el">Η στήλη είναι πραγματική ημερομηνία, και κάθε εκτέλεση βγήκε σωστή.</p></div></div></div>
+  </div>
+
+  <div class="part"><h3><small>3.5</small><span lang="en">Key findings</span><span lang="el">Βασικά ευρήματα</span></h3>
+    <div class="find">
+      <div class="box"><h3><span lang="en">Structure helps everyone</span><span lang="el">Η δομή βοηθά όλους</span></h3><p lang="en">Without documentation, the star schema raised accuracy by 43 to 70 points for every model.</p><p lang="el">Χωρίς τεκμηρίωση, το star schema ανέβασε την ακρίβεια κατά 43 έως 70 μονάδες σε κάθε μοντέλο.</p></div>
+      <div class="box"><h3><span lang="en">Small models need it</span><span lang="el">Τα μικρά μοντέλα τη χρειάζονται</span></h3><p lang="en">With documented raw tables, the local models stayed at 27–28%. On the star schema they reached 63–85%.</p><p lang="el">Με τεκμηριωμένους ακατέργαστους πίνακες, τα τοπικά μοντέλα έμειναν στο 27–28%. Στο star schema έφτασαν στο 63–85%.</p></div>
+      <div class="box"><h3><span lang="en">Self-correction is no safety net</span><span lang="el">Η αυτοδιόρθωση δεν αρκεί</span></h3><p lang="en">On raw data it added 3.3 points at most. For the commercial models it mostly turned visible errors into silent ones.</p><p lang="el">Στα ακατέργαστα δεδομένα πρόσθεσε το πολύ 3,3 μονάδες. Στα εμπορικά μοντέλα, κυρίως έκανε τα ορατά λάθη αόρατα.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+#map{position:relative;display:grid;grid-template-columns:minmax(0,300px) minmax(0,280px);justify-content:space-between;gap:20px;margin-top:32px}#map svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}#map path{fill:none;stroke:#344759;stroke-width:2;transition:stroke .2s,opacity .2s}#map path.on{stroke:var(--blue);stroke-width:3}#map.act path:not(.on){opacity:.18}
+#map div{display:grid;gap:10px;align-content:space-around;position:relative}#map button{min-height:44px;padding:6px 14px;text-align:left;font:600 16px/1.25 Commissioner,system-ui,sans-serif;color:var(--ink);background:var(--panel2);border:1px solid var(--line);cursor:pointer;transition:opacity .2s}#map div+div button{min-height:62px;background:#12304c;border-color:#2b608f}#map button.on{border-color:var(--blue);background:var(--deep);color:#fff}#map.act button:not(.on){opacity:.4}
+@media(max-width:700px){#map{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:44px;padding:14px}#map button{padding:6px 9px;font-size:14px}}
+</style>
+<section class="wrap" id="skills">
+  <p class="no">04</p><h2><span lang="en">Skills</span><span lang="el">Δεξιότητες</span></h2>
+  <p class="sub" lang="en">Tap a skill to see where I've used it, or a place to see what I used there.</p><p class="sub" lang="el">Πάτησε μια δεξιότητα για να δεις πού τη χρησιμοποίησα, ή ένα μέρος για να δεις τι χρησιμοποίησα εκεί.</p>
+  <div class="box" id="map"></div>
+  <ul class="tags" style="margin-top:18px"><li>R</li><li>SQL Server</li><li>MySQL</li><li>SSIS</li><li>Hadoop</li><li>Spark</li><li>SSRS</li><li>scikit-learn</li><li>pandas</li></ul>
+</section>
+
+<style>
+.proj .box{padding:0;gap:0}.proj .viz{min-height:148px;display:flex;flex-direction:column;justify-content:flex-end;gap:12px;padding:18px 22px;background:linear-gradient(160deg,#12395d,#112231);border-bottom:1px solid var(--line)}.proj .bd{padding:20px 22px 24px;display:grid;gap:11px}.proj .viz p{font:400 14px/1.4 var(--mono);color:var(--pale)}
+.sq{display:flex;flex-wrap:wrap;gap:3px}.sq i{width:11px;height:11px;background:#3a6d9c}.sq i.b{background:var(--blue)}.sq i.a{background:var(--amber)}.sq.s i{width:5px;height:5px}.sq.s{gap:2px}.ba{display:grid;grid-template-columns:58px minmax(0,1fr);gap:9px 10px;font:400 14px/1.2 var(--mono);color:var(--ink)}.sqs{display:flex;gap:20px;align-items:center}
+.dash{border-style:dashed!important;background:none!important}@media(min-width:1130px){.dash{grid-column:span 2}}
+</style>
+<section class="wrap" id="projects">
+  <p class="no">05</p><h2>Projects</h2>
+  <p class="sub" lang="en">Work I've built at Aegean, plus research and a home project. In the first three, one square is five minutes of run time.</p><p class="sub" lang="el">Δουλειά που έχω φτιάξει στην Aegean, μαζί με έρευνα και κάτι προσωπικό. Στα τρία πρώτα, κάθε τετράγωνο είναι πέντε λεπτά εκτέλεσης.</p>
+  <div class="cards proj" style="margin-top:34px">
+    <article class="box"><div class="viz"><div class="ba"><span lang="en">before</span><span lang="el">πριν</span><span class="sq" data-q="48"></span><span lang="en">now</span><span lang="el">τώρα</span><span class="sq" data-q="1" data-c="b"></span></div><p>~4 <span lang="en">hours</span><span lang="el">ώρες</span> → &lt;5 <span lang="en">minutes</span><span lang="el">λεπτά</span></p></div><div class="bd"><ul class="tags"><li>Power BI</li><li>Oracle</li></ul><h3><span lang="en">Billing statements against sales</span><span lang="el">Τιμολογήσεις απέναντι σε πωλήσεις</span></h3><p lang="en">A dashboard that compares the monthly industry billing statements, which arrive as PDFs, with our own sales data. The refresh used to read every page of very long files. Now it reads only the summary page with the totals.</p><p lang="el">Dashboard που συγκρίνει τις μηνιαίες τιμολογήσεις του κλάδου, που έρχονται σε PDF, με τις δικές μας πωλήσεις. Η ανανέωση διάβαζε κάθε σελίδα πολύ μεγάλων αρχείων. Τώρα διαβάζει μόνο τη συνοπτική σελίδα με τα σύνολα.</p></div></article>
+    <article class="box"><div class="viz"><div class="ba"><span lang="en">before</span><span lang="el">πριν</span><span class="sq" data-q="24"></span><span lang="en">now</span><span lang="el">τώρα</span><span class="sq" data-q="1" data-c="b"></span></div><p>~2 <span lang="en">hours</span><span lang="el">ώρες</span> → ~5 <span lang="en">minutes</span><span lang="el">λεπτά</span></p></div><div class="bd"><ul class="tags"><li>Python</li><li>PL/SQL</li><li>Excel</li></ul><h3><span lang="en">Month-end revenue reports</span><span lang="el">Αναφορές εσόδων τέλους μήνα</span></h3><p lang="en">Exports used to be pasted into a set of Excel workbooks by hand. One Python run now updates them all, carries each report forward from the previous month and checks the results along the way.</p><p lang="el">Οι εξαγωγές περνούσαν με το χέρι σε μια σειρά από αρχεία Excel. Τώρα μία εκτέλεση σε Python τα ενημερώνει όλα, συνεχίζει κάθε αναφορά από τον προηγούμενο μήνα και ελέγχει τα αποτελέσματα στην πορεία.</p></div></article>
+    <article class="box"><div class="viz"><div class="ba"><span lang="en">before</span><span lang="el">πριν</span><span class="sq" data-q="30"></span><span lang="en">now</span><span lang="el">τώρα</span><span class="sq" data-q="3" data-c="b"></span></div><p>2–3 <span lang="en">hours</span><span lang="el">ώρες</span> → 15 <span lang="en">minutes</span><span lang="el">λεπτά</span></p></div><div class="bd"><ul class="tags"><li>PL/SQL</li><li>Power BI</li></ul><h3><span lang="en">Promo-code utilisation</span><span lang="el">Χρήση promo codes</span></h3><p lang="en">Discrepancies had been flagged in the monthly figures. I rewrote the database procedure, corrected the results and validated them against Accounting's own file. The faster run came with the rewrite.</p><p lang="el">Είχαν εντοπιστεί αποκλίσεις στα μηνιαία στοιχεία. Ξαναέγραψα τη διαδικασία στη βάση, διόρθωσα τα αποτελέσματα και τα επιβεβαίωσα με το αρχείο του Λογιστηρίου. Με την ίδια αλλαγή έγινε και πολύ πιο γρήγορη.</p></div></article>
+    <article class="box"><div class="viz"><div class="sq" data-q="5" data-w="1"></div><p><span lang="en">5 file formats → 1 table</span><span lang="el">5 μορφές αρχείων → 1 πίνακας</span></p></div><div class="bd"><ul class="tags"><li>Python</li><li>pandas</li><li>Oracle SQL</li></ul><h3><span lang="en">Card payment reconciliation</span><span lang="el">Συμφωνία πληρωμών με κάρτα</span></h3><p lang="en">Five payment processors send settlement files, each in its own format. My pipeline brings them into one structure and matches them to sales, booking by booking. It lists what is missing on either side, and Accounting uses it every month.</p><p lang="el">Πέντε πάροχοι πληρωμών στέλνουν αρχεία εκκαθάρισης, ο καθένας με δική του μορφή. Η ροή μου τα φέρνει σε ενιαία δομή και τα ταιριάζει με τις πωλήσεις, κράτηση προς κράτηση. Δείχνει τι λείπει από κάθε πλευρά, και το Λογιστήριο τη χρησιμοποιεί κάθε μήνα.</p></div></article>
+    <article class="box"><div class="viz"><div class="sqs"><div class="sq" data-q="40" data-a="17,31" style="width:137px"></div><b>=</b><div class="sq" data-q="40" data-a="17,31" style="width:137px"></div></div><p><span lang="en">two databases, ticket by ticket</span><span lang="el">δύο βάσεις, εισιτήριο προς εισιτήριο</span></p></div><div class="bd"><ul class="tags"><li>Python</li><li>Oracle</li><li>IBM Db2</li><li>AWS</li></ul><h3><span lang="en">Moving revenue data to the cloud</span><span lang="el">Μεταφορά δεδομένων εσόδων στο cloud</span></h3><p lang="en">I contribute to the migration to an AWS data lake. I map source to target fields, compare the two databases in Python and trace each mismatch to its cause, such as refunds, voids and agency memos.</p><p lang="el">Συμμετέχω στη μεταφορά σε data lake στο AWS. Αντιστοιχίζω τα πεδία, συγκρίνω τις δύο βάσεις σε Python και βρίσκω την αιτία κάθε διαφοράς, όπως refunds, voids και agency memos.</p></div></article>
+    <article class="box"><div class="viz"><div class="sq" data-q="20" data-c="b"></div><p><span lang="en">20 people in 4 teams</span><span lang="el">20 άτομα σε 4 ομάδες</span></p></div><div class="bd"><ul class="tags"><li>Power Apps</li></ul><h3><span lang="en">Productivity platform</span><span lang="el">Πλατφόρμα παραγωγικότητας</span></h3><p lang="en">An app I developed so that teams can record and follow their work in one place. It was part of the department's move from manual Excel to automated workflows and dashboards.</p><p lang="el">Εφαρμογή που ανέπτυξα για να καταγράφουν και να παρακολουθούν οι ομάδες τη δουλειά τους σε ένα σημείο. Ήταν μέρος της μετάβασης του τμήματος από χειροκίνητα Excel σε αυτοματοποιημένες ροές και dashboards.</p></div></article>
+    <article class="box"><div class="viz"><div class="sq s" data-q="500"></div><p><span lang="en">500 tweets labelled by people</span><span lang="el">500 tweets με ετικέτες από ανθρώπους</span></p></div><div class="bd"><ul class="tags"><li>NLP</li><li>LoRA</li><li>transformers</li></ul><h3><span lang="en">Sentiment in a crisis</span><span lang="el">Το συναίσθημα σε μια κρίση</span></h3><p lang="en">A co-authored paper, under revision at a journal, on how well automatic labels capture sentiment in tweets about the Russia–Ukraine war. Results will be added once it is published.</p><p lang="el">Άρθρο με συν-συγγραφέα, σε αναθεώρηση σε επιστημονικό περιοδικό, για το πόσο καλά οι αυτόματες ετικέτες αποδίδουν το συναίσθημα σε tweets για τον πόλεμο Ρωσίας–Ουκρανίας. Τα αποτελέσματα θα μπουν όταν δημοσιευτεί.</p></div></article>
+    <article class="box dash"><div class="bd" style="align-content:center;height:100%"><p class="lab"><span lang="en">at home</span><span lang="el">στο σπίτι</span></p><h3><span lang="en">A small Linux server</span><span lang="el">Ένας μικρός Linux server</span></h3><p lang="en">A second-hand mini PC with Ubuntu Server. It backs up photos, streams media and wakes my desktop from afar. Everything runs in containers, updates on a schedule and is reachable only through a private network.</p><p lang="el">Ένα μεταχειρισμένο mini PC με Ubuntu Server. Κρατά αντίγραφα φωτογραφιών, παίζει ταινίες και μουσική, και ξυπνά τον υπολογιστή μου από μακριά. Όλα τρέχουν σε containers, ενημερώνονται με πρόγραμμα και είναι προσβάσιμα μόνο από ιδιωτικό δίκτυο.</p><ul class="tags"><li>Ubuntu</li><li>Docker</li><li>cron</li></ul></div></article>
+  </div>
+</section>
+
+<style>
+.con{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:14px;margin-top:32px}.con .box{display:grid;gap:6px;text-decoration:none;align-content:center;min-height:104px}.con a.box:hover{border-color:var(--blue);background:var(--panel2)}.con b{font-size:20px;overflow-wrap:anywhere}#copy{justify-self:start;margin-top:8px;min-height:44px;font-size:15px}
+footer{border-top:1px solid var(--line);padding-block:26px 40px;font:400 14px var(--mono);color:var(--mute)}
+</style>
+<section class="wrap" id="contact">
+  <p class="no">06</p><h2><span lang="en">Say hello</span><span lang="el">Πες ένα γεια</span></h2>
+  <p class="sub" lang="en">To talk about data, reconciliations, dbt or language models.</p><p class="sub" lang="el">Για κουβέντα γύρω από δεδομένα, συμφωνίες, dbt ή γλωσσικά μοντέλα.</p>
+  <div class="con">
+    <div class="box"><span class="lab">email</span><a href="mailto:antoniosmpalaskas@gmail.com"><b id="mail">antoniosmpalaskas@gmail.com</b></a><button class="btn out" id="copy" type="button"><span lang="en">Copy address</span><span lang="el">Αντιγραφή</span></button></div>
+    <a class="box" href="https://linkedin.com/in/antonis-balaskas-95b14413b"><span class="lab">linkedin</span><b>antonis-balaskas</b></a>
+    <a class="box" href="https://github.com/AntonisBalaskas"><span class="lab">github</span><b>AntonisBalaskas</b></a>
+    <a class="box cvlink" href="Antonis_Balaskas_CV.pdf" download><span class="lab">pdf</span><b><span lang="en">CV in English</span><span lang="el">CV στα αγγλικά</span></b></a>
+  </div>
+</section>
+</main>
+<footer class="wrap">© 2026 Antonis Balaskas · <span lang="en">Athens</span><span lang="el">Αθήνα</span></footer>
+
+<script>
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],root=document.documentElement,calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const press=(box,v)=>box.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===String(v)));
+const pick=(box,fn)=>box.addEventListener('click',e=>{const b=e.target.closest('button');if(b){press(box,b.dataset.v);fn(b.dataset.v)}});
+const two=(en,el)=>`<span lang="en">${en}</span><span lang="el">${el}</span>`;
+
+/* Language, menu */
+let redrawMap=()=>{};
+const setLang=l=>{root.dataset.l=l;root.lang=l;press($('#langs'),l);redrawMap();try{localStorage.setItem('lang',l)}catch(e){}};
+pick($('#langs'),setLang);
+const menu=o=>{$('#nav').classList.toggle('open',o);$('#burger').setAttribute('aria-expanded',o)};
+$('#burger').addEventListener('click',()=>menu(!$('#nav').classList.contains('open')));
+$('#nav').addEventListener('click',e=>{if(e.target.closest('a'))menu(false)});
+const spy=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)$$('#nav a').forEach(a=>a.classList.toggle('on',a.hash==='#'+e.target.id))}),{rootMargin:'-35% 0px -60% 0px'});
+$$('main section').forEach(s=>spy.observe(s));
+
+/* Typed prompt */
+if(!calm){const el=$('#typed'),s=el.textContent;let i=0;el.textContent='';const tick=()=>{el.textContent=s.slice(0,++i);if(i<s.length)setTimeout(tick,55)};setTimeout(tick,350)}
+
+/* Hero: rows snap from a raw scatter into tables */
+const cv=$('#cv'),cx=cv.getContext('2d');let seed=7;const rnd=()=>(seed=seed*16807%2147483647)/2147483647;
+const T=[{x:.36,y:.46,c:10,r:5,l:'fct_orders'},{x:.70,y:.36,c:10,r:4,l:'fct_order_lines'},{x:.17,y:.22,c:6,r:3,l:'dim_customer'},{x:.83,y:.13,c:6,r:3,l:'dim_product'},{x:.16,y:.69,c:4,r:2,l:'dim_employee'},{x:.46,y:.73,c:6,r:2,l:'dim_date'},{x:.48,y:.17,c:3,r:2,l:'dim_shipper'},{x:.81,y:.62,c:5,r:4,l:'quarantine',bad:1}],K=[[0,1],[0,2],[0,4],[0,5],[0,6],[1,3]];
+const P=[];T.forEach(k=>{for(let r=0;r<k.r;r++)for(let c=0;c<k.c;c++)P.push({k,r,c,x:.03+.94*rnd(),y:.04+.9*rnd(),d:.4*rnd(),v:.45+.55*rnd()})});
+const good=P.filter(p=>!p.k.bad).length;
+let W=0,H=0,t=1,goal=1,raf=0;const ease=v=>1-((1-v)**3),snap=v=>Math.round(v/2)*2;
+const paint=()=>{const dpr=Math.min(2,devicePixelRatio||1);if(cv.width!==Math.round(W*dpr)||cv.height!==Math.round(H*dpr)){cv.width=W*dpr;cv.height=H*dpr}
+ cx.setTransform(dpr,0,0,dpr,0,0);cx.clearRect(0,0,W,H);const s=W<460?6:9,q=s-2,o=Math.max(0,(t-.72)/.28);
+ cx.globalAlpha=o;cx.fillStyle='#4cb2ff';K.forEach(([a,b])=>{const A=T[a],B=T[b],dx=(B.x-A.x)*W,dy=(B.y-A.y)*H,n=Math.hypot(dx,dy)/9;for(let i=0;i<n;i++)cx.fillRect(snap(A.x*W+dx*i/n),snap(A.y*H+dy*i/n),4,4)});
+ T.forEach(k=>{const w=k.c*s+10,h=k.r*s+10,x=snap(k.x*W-w/2),y=snap(k.y*H-h/2),main=k.c===10;cx.globalAlpha=o;cx.fillStyle='#0f1c29';cx.fillRect(x,y,w,h);cx.strokeStyle=k.bad?'#ffb650':main?'#4cb2ff':'#3d617f';cx.lineWidth=2;cx.setLineDash(k.bad?[6,4]:[]);cx.strokeRect(x,y,w,h);cx.setLineDash([]);
+  cx.font='600 12px "JetBrains Mono",monospace';cx.textAlign='center';const lw=cx.measureText(k.l).width+8;cx.fillStyle='#0a0f15';cx.fillRect(k.x*W-lw/2,y-21,lw,17);cx.fillStyle=k.bad?'#ffb650':'#eef4f8';cx.fillText(k.l,k.x*W,y-8)});
+ P.forEach(p=>{const k=p.k,e=ease(Math.min(1,Math.max(0,(t-p.d)/.55))),tx=k.x*W-k.c*s/2+p.c*s+1,ty=k.y*H-k.r*s/2+p.r*s+1,x=p.x*W*(1-e)+tx*e,y=p.y*H*(1-e)+ty*e,z=4+(q-4)*e;cx.globalAlpha=p.v+(1-p.v)*e*.8;cx.fillStyle=k.bad?'#ffb650':p.r===0&&e>.98?'#c4e5ff':e>.98?'#4cb2ff':'#8fb0ca';cx.fillRect(e<1?snap(x):x,e<1?snap(y):y,z,z)});cx.globalAlpha=1;
+ const f=ease(Math.min(1,Math.max(0,(t-.3)/.7)));$('#l-rows').textContent=Math.round(good*f);$('#l-bad').textContent=Math.round((P.length-good)*f);$('#l-acc').textContent=Math.round(20+60*f)+'%';$('#l-state').textContent=t>.98?'modelled':t<.02?'raw':'building'};
+const go=v=>{goal=v;$('.toraw').hidden=!v;$('.tostar').hidden=!!v;cancelAnimationFrame(raf);if(calm){t=v;paint();return}const from=t,t0=performance.now(),step=n=>{const p=Math.min(1,(n-t0)/1700);t=from+(v-from)*p;paint();if(p<1)raf=requestAnimationFrame(step)};raf=requestAnimationFrame(step)};
+const fit=()=>{W=cv.clientWidth;H=cv.clientHeight;const wide=innerWidth>860;Object.assign(T[7],wide?{x:.24,y:.88}:{x:.81,y:.62});if(W&&H)paint()};
+cv.addEventListener('click',()=>go(goal?0:1));$('#flip').addEventListener('click',()=>go(goal?0:1));
+if(!calm){t=0;setTimeout(()=>go(1),1100)}
+const roc=new ResizeObserver(fit);roc.observe(cv);fit();document.fonts?.ready.then(fit);
+
+/* Journey */
+const m=(y,mo)=>(y-2020)*12+mo-1,today=new Date(),nowM=Math.min(m(2027,6),m(today.getFullYear(),today.getMonth()+1)+today.getDate()/31),span=m(2027,7);
+const J=[['MSc Information Systems','amber',m(2020,10),m(2022,10)],['Ergoman','blue',m(2022,2),m(2022,10)],['Aegean Airlines','blue',m(2022,10),nowM],['MSc Data Science','amber',m(2024,10),nowM]];
+$('#g').innerHTML='<div class="ax">'+[2020,2021,2022,2023,2024,2025,2026,2027].map(y=>`<u style="left:${m(y,1)/span*100}%">${y}</u>`).join('')+`<u class="t" style="left:${nowM/span*100}%"><span>${two('today','σήμερα')}</span></u></div>`+J.map(j=>`<div class="gr"><span>${j[0]}</span><div class="tr"><i style="--c:var(--${j[1]});--n:${Math.round(j[3]-j[2])};left:${j[2]/span*100}%;width:${(j[3]-j[2])/span*100}%"></i></div></div>`).join('');
+
+/* Counters: final values are in the HTML, they only replay on first sight */
+if(!calm){const co=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;co.unobserve(e.target);const n=+e.target.dataset.n,t0=performance.now(),f=x=>{const p=Math.min(1,(x-t0)/1100);e.target.textContent=Math.round(n*(1-(1-p)**3)).toLocaleString('en-US');if(p<1)requestAnimationFrame(f)};requestAnimationFrame(f)}),{threshold:.6});$$('[data-n]').forEach(b=>co.observe(b))}
+
+/* Accuracy: [model, en, el, raw, star, raw+docs, star+docs] */
+const M=[['Llama 3 8B','local','τοπικό',20,63.3,26.7,80],['Qwen2.5-Coder 7B','local','τοπικό',20,80,28.3,85],['GPT-6.1 Sol','commercial','εμπορικό',30,100,100,100],['Claude Sonnet 5.5','commercial','εμπορικό',38.3,100,98.3,100]];
+$('#bars').innerHTML=M.map(r=>`<div><h4>${r[0]}<small>${two(r[1],r[2])}</small></h4><div class="row"><span>raw</span><div><i style="--c:var(--mute)"></i></div><b></b></div><div class="row"><span>star</span><div><i style="--c:var(--blue)"></i></div><b></b></div></div>`).join('');
+const docs=d=>$$('#bars .row').forEach((r,i)=>{const v=M[i>>1][3+i%2+2*d];r.querySelector('i').style.setProperty('--v',v);r.querySelector('b').textContent=Math.round(v)+'%'});
+pick($('#docs'),v=>docs(+v));docs(0);
+pick($('#tabs'),v=>$$('.case').forEach((c,i)=>c.hidden=i!=v));
+
+/* Skills map */
+const A=[['Python',[0,1,2]],['SQL · PL/SQL',[0,1]],['Power BI',[0]],[two('Reconciliation','Συμφωνία δεδομένων'),[0,1]],['Power Apps',[0]],[two('Cloud migration','Μεταφορά στο cloud'),[0]],['dbt · Airflow',[1]],[two('Data modelling','Μοντελοποίηση'),[1]],[two('LLM evaluation','Αξιολόγηση LLM'),[1,2]],['NLP · LoRA',[2]],[two('Statistics','Στατιστική'),[1,2]],['Docker',[1,4]],['Linux',[4]],['Tableau',[3]]],B=['Aegean Airlines',two('MSc thesis','Διπλωματική'),two('Research paper','Επιστημονικό άρθρο'),'Ergoman',two('Home server','Server στο σπίτι')];
+const map=$('#map');map.innerHTML='<svg aria-hidden="true"></svg><div>'+A.map((a,i)=>`<button type="button" data-a="${i}">${a[0]}</button>`).join('')+'</div><div>'+B.map((b,i)=>`<button type="button" data-b="${i}">${b}</button>`).join('')+'</div>';
+const ba=$$('#map [data-a]'),bb=$$('#map [data-b]'),links=A.flatMap((a,i)=>a[1].map(b=>[i,b]));
+$('#map svg').innerHTML=links.map(()=>'<path/>').join('');const paths=$$('#map path');
+redrawMap=()=>{const o=map.getBoundingClientRect(),bw=map.clientLeft;links.forEach(([a,b],i)=>{const p=ba[a].getBoundingClientRect(),q=bb[b].getBoundingClientRect(),x1=p.right-o.left-bw,y1=p.top+p.height/2-o.top-bw,x2=q.left-o.left-bw,y2=q.top+q.height/2-o.top-bw,c=(x2-x1)*.5;paths[i].setAttribute('d',`M${x1} ${y1}C${x1+c} ${y1} ${x2-c} ${y2} ${x2} ${y2}`)})};
+let held=null;const show=b=>{map.classList.toggle('act',!!b);const S=new Set();if(b){S.add(b);links.forEach(([x,y],i)=>{const hit=b===ba[x]||b===bb[y];paths[i].classList.toggle('on',hit);if(hit){S.add(ba[x]);S.add(bb[y])}})}else paths.forEach(p=>p.classList.remove('on'));[...ba,...bb].forEach(x=>x.classList.toggle('on',S.has(x)))};
+map.addEventListener('click',e=>{const b=e.target.closest('button');held=b===held?null:b;show(held)});
+map.addEventListener('pointerover',e=>{if(e.pointerType==='mouse')show(e.target.closest('button')||held)});map.addEventListener('pointerleave',()=>show(held));
+const rom=new ResizeObserver(()=>redrawMap());rom.observe(map);redrawMap();
+
+/* Project squares */
+$$('[data-q]').forEach(q=>{const n=+q.dataset.q,a=(q.dataset.a||'').split(',').filter(Boolean).map(Number);q.innerHTML=Array.from({length:n},(_,i)=>`<i class="${a.includes(i)?'a':q.dataset.c||''}"></i>`).join('');if(q.dataset.w){q.style.gap='6px';q.style.flexDirection='column';[...q.children].forEach((c,i)=>{c.style.width=[62,88,46,74,54][i]+'%';c.style.background=['#4cb2ff','#c4e5ff','#1c6fc4','#7f9fbb','#ffb650'][i]})}});
+
+/* Copy */
+$('#copy').addEventListener('click',async()=>{const b=$('#copy'),old=b.innerHTML,el=root.dataset.l==='el';try{await navigator.clipboard.writeText($('#mail').textContent);b.textContent=el?'Αντιγράφηκε':'Copied'}catch(e){b.textContent=el?'Διάλεξέ το με το χέρι':'Select it by hand'}setTimeout(()=>b.innerHTML=old,1800)});
+
+try{if(localStorage.getItem('lang')==='el')setLang('el')}catch(e){}
+}
+</script>
+</body>
+</html>
