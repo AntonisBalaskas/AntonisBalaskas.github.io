@@ -256,6 +256,17 @@ HAVING sum(o.net_amount) &gt; 30000</pre><p lang="en">The cleaning ran once, in 
 .sq{display:flex;flex-wrap:wrap;gap:3px}.sq i{width:11px;height:11px;background:#3a6d9c}.sq i.b{background:var(--blue)}.sq i.a{background:var(--amber)}.sq.s i{width:5px;height:5px}.sq.s{gap:2px}.ba{display:grid;grid-template-columns:58px minmax(0,1fr);gap:9px 10px;font:400 14px/1.2 var(--mono);color:var(--ink)}.sqs{display:flex;gap:20px;align-items:center}
 .dash{border-style:dashed!important;background:none!important}@media(min-width:1130px){.dash{grid-column:span 2}}
 </style>
+<style>
+.hl{border:1px solid var(--line);background:var(--bg);padding:14px 16px;display:grid;gap:12px;font:400 14px/1.4 var(--mono)}
+.hl dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(128px,1fr));gap:12px 18px;margin:0}
+.hl dt{color:var(--mute);font-size:12px;text-transform:lowercase}.hl dd{margin:2px 0 0;color:var(--ink);font-size:17px}
+.hl .lab{display:flex;align-items:center;gap:9px;margin:0}
+.hl .upd{color:var(--mute);font-size:12px;margin:0}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--mute);display:inline-block;flex:none}
+.hl.on .dot{background:#3ddc84;animation:hlp 2s infinite}.hl.off .dot{background:var(--amber)}
+@keyframes hlp{0%{box-shadow:0 0 0 0 rgba(61,220,132,.55)}70%{box-shadow:0 0 0 8px rgba(61,220,132,0)}100%{box-shadow:0 0 0 0 rgba(61,220,132,0)}}
+@media(prefers-reduced-motion:reduce){.hl.on .dot{animation:none}}
+</style>
 <section class="wrap" id="projects">
   <p class="no">05</p><h2>Projects</h2>
   <p class="sub" lang="en">Work I've built at Aegean, plus research and a home project. In the first three, one square is five minutes of run time.</p><p class="sub" lang="el">Δουλειά που έχω φτιάξει στην Aegean, μαζί με έρευνα και κάτι προσωπικό. Στα τρία πρώτα, κάθε τετράγωνο είναι πέντε λεπτά εκτέλεσης.</p>
@@ -267,7 +278,9 @@ HAVING sum(o.net_amount) &gt; 30000</pre><p lang="en">The cleaning ran once, in 
     <article class="box"><div class="viz"><div class="sqs"><div class="sq" data-q="40" data-a="17,31" style="width:137px"></div><b>=</b><div class="sq" data-q="40" data-a="17,31" style="width:137px"></div></div><p><span lang="en">two databases, ticket by ticket</span><span lang="el">δύο βάσεις, εισιτήριο προς εισιτήριο</span></p></div><div class="bd"><ul class="tags"><li>Python</li><li>Oracle</li><li>IBM Db2</li><li>AWS</li></ul><h3><span lang="en">Moving revenue data to the cloud</span><span lang="el">Μεταφορά δεδομένων εσόδων στο cloud</span></h3><p lang="en">I contribute to the migration to an AWS data lake. I map source to target fields, compare the two databases in Python and trace each mismatch to its cause, such as refunds, voids and agency memos.</p><p lang="el">Συμμετέχω στη μεταφορά σε data lake στο AWS. Αντιστοιχίζω τα πεδία, συγκρίνω τις δύο βάσεις σε Python και βρίσκω την αιτία κάθε διαφοράς, όπως refunds, voids και agency memos.</p></div></article>
     <article class="box"><div class="viz"><div class="sq" data-q="20" data-c="b"></div><p><span lang="en">20 people in 4 teams</span><span lang="el">20 άτομα σε 4 ομάδες</span></p></div><div class="bd"><ul class="tags"><li>Power Apps</li></ul><h3><span lang="en">Productivity platform</span><span lang="el">Πλατφόρμα παραγωγικότητας</span></h3><p lang="en">An app I developed so that teams can record and follow their work in one place. It was part of the department's move from manual Excel to automated workflows and dashboards.</p><p lang="el">Εφαρμογή που ανέπτυξα για να καταγράφουν και να παρακολουθούν οι ομάδες τη δουλειά τους σε ένα σημείο. Ήταν μέρος της μετάβασης του τμήματος από χειροκίνητα Excel σε αυτοματοποιημένες ροές και dashboards.</p></div></article>
     <article class="box"><div class="viz"><div class="sq s" data-q="500"></div><p><span lang="en">500 tweets labelled by people</span><span lang="el">500 tweets με ετικέτες από ανθρώπους</span></p></div><div class="bd"><ul class="tags"><li>NLP</li><li>LoRA</li><li>transformers</li></ul><h3><span lang="en">Sentiment in a crisis</span><span lang="el">Το συναίσθημα σε μια κρίση</span></h3><p lang="en">A co-authored paper, under revision at a journal, on how well automatic labels capture sentiment in tweets about the Russia–Ukraine war. Results will be added once it is published.</p><p lang="el">Άρθρο με συν-συγγραφέα, σε αναθεώρηση σε επιστημονικό περιοδικό, για το πόσο καλά οι αυτόματες ετικέτες αποδίδουν το συναίσθημα σε tweets για τον πόλεμο Ρωσίας–Ουκρανίας. Τα αποτελέσματα θα μπουν όταν δημοσιευτεί.</p></div></article>
-    <article class="box dash"><div class="bd" style="align-content:center;height:100%"><p class="lab"><span lang="en">at home</span><span lang="el">στο σπίτι</span></p><h3><span lang="en">A small Linux server</span><span lang="el">Ένας μικρός Linux server</span></h3><p lang="en">A second-hand mini PC with Ubuntu Server. It backs up photos, streams media and wakes my desktop from afar. Everything runs in containers, updates on a schedule and is reachable only through a private network.</p><p lang="el">Ένα μεταχειρισμένο mini PC με Ubuntu Server. Κρατά αντίγραφα φωτογραφιών, παίζει ταινίες και μουσική, και ξυπνά τον υπολογιστή μου από μακριά. Όλα τρέχουν σε containers, ενημερώνονται με πρόγραμμα και είναι προσβάσιμα μόνο από ιδιωτικό δίκτυο.</p><ul class="tags"><li>Ubuntu</li><li>Docker</li><li>cron</li></ul></div></article>
+    <article class="box dash"><div class="bd" style="align-content:center;height:100%"><p class="lab"><span lang="en">at home</span><span lang="el">στο σπίτι</span></p><h3><span lang="en">A homelab with its own data warehouse</span><span lang="el">Ένα homelab με δική του αποθήκη δεδομένων</span></h3><p lang="en">A second-hand mini PC running 20 containers: photo backup, media, a password manager, monitoring with alerts, and n8n automations. Every hour, n8n loads server, network and photo-library data into PostgreSQL, dbt turns it into tested daily models, and Metabase charts them. Everything is private behind Tailscale, except the live panel below.</p><p lang="el">Ένα μεταχειρισμένο mini PC με 20 containers: αντίγραφα φωτογραφιών, ταινίες και μουσική, διαχείριση κωδικών, παρακολούθηση με ειδοποιήσεις και αυτοματισμούς με n8n. Κάθε ώρα το n8n φορτώνει δεδομένα του server, του δικτύου και των φωτογραφιών σε PostgreSQL, το dbt τα κάνει ελεγμένα ημερήσια μοντέλα και το Metabase τα δείχνει σε γραφήματα. Όλα είναι ιδιωτικά πίσω από το Tailscale, εκτός από τον ζωντανό πίνακα από κάτω.</p>
+    <div class="hl" id="hl" aria-live="polite"><p class="lab"><i class="dot"></i><span lang="en">live from my homelab</span><span lang="el">ζωντανά από το homelab</span></p><dl id="hl-d"><div><dt>status</dt><dd><span lang="en">connecting…</span><span lang="el">σύνδεση…</span></dd></div></dl><p class="upd" id="hl-u"></p></div>
+    <ul class="tags"><li>Ubuntu</li><li>Docker</li><li>n8n</li><li>PostgreSQL</li><li>dbt</li><li>Metabase</li><li>Prometheus</li><li>Tailscale</li></ul></div></article>
   </div>
 </section>
 
@@ -360,6 +373,39 @@ $$('[data-q]').forEach(q=>{const n=+q.dataset.q,a=(q.dataset.a||'').split(',').f
 $('#copy').addEventListener('click',async()=>{const b=$('#copy'),old=b.innerHTML,el=root.dataset.l==='el';try{await navigator.clipboard.writeText($('#mail').textContent);b.textContent=el?'Αντιγράφηκε':'Copied'}catch(e){b.textContent=el?'Διάλεξέ το με το χέρι':'Select it by hand'}setTimeout(()=>b.innerHTML=old,1800)});
 
 try{if(localStorage.getItem('lang')==='el')setLang('el')}catch(e){}
+}
+</script>
+<script>
+{
+// Live numbers from my home server (public read-only endpoint via Tailscale Funnel)
+const URL='https://nuc.taileab86f.ts.net:10000/stats';
+const box=document.getElementById('hl'),dl=document.getElementById('hl-d'),up=document.getElementById('hl-u');
+const two=(en,el)=>`<span lang="en">${en}</span><span lang="el">${el}</span>`;
+const row=(en,el,v)=>`<div><dt>${two(en,el)}</dt><dd>${v}</dd></div>`;
+const n=(v,d=0)=>v==null?'–':Number(v).toLocaleString('en',{maximumFractionDigits:d});
+async function load(){
+  const ctl=new AbortController(),t=setTimeout(()=>ctl.abort(),7000);
+  try{
+    const r=await fetch(URL,{signal:ctl.signal,cache:'no-store'});
+    if(!r.ok)throw 0;
+    const d=await r.json();
+    box.className='hl on';
+    dl.innerHTML=
+      row('uptime','σε λειτουργία',two(n(d.uptime_days,1)+' days',n(d.uptime_days,1)+' μέρες'))+
+      row('containers','containers',n(d.containers))+
+      row('cpu · temp','cpu · θερμοκρασία',n(d.cpu_pct)+'% · '+n(d.temp_c)+'°C')+
+      row('internet','ίντερνετ',n(d.download_mbps)+'↓ '+n(d.upload_mbps)+'↑ Mbps')+
+      row('photos managed','φωτογραφίες',n(d.photos));
+    const hm=new Date(d.updated).toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit',timeZone:'Europe/Athens'});
+    up.innerHTML=two('updated '+hm+' Athens time · refreshes every minute','ενημέρωση '+hm+' ώρα Αθήνας · ανανεώνεται κάθε λεπτό');
+  }catch(e){
+    box.className='hl off';
+    dl.innerHTML=row('status','κατάσταση',two('offline right now','εκτός σύνδεσης τώρα'));
+    up.innerHTML=two('It is a real box at home, so power cuts happen. Try again later.','Είναι αληθινό μηχάνημα στο σπίτι, οπότε συμβαίνουν διακοπές ρεύματος. Δοκίμασε αργότερα.');
+  }finally{clearTimeout(t)}
+}
+load();
+setInterval(()=>{if(!document.hidden)load()},60000);
 }
 </script>
 </body>
